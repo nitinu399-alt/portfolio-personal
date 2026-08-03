@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitin Upadhyay — Portfolio</title>
+<meta name="description" content="Nitin Upadhyay — B.Sc IT graduate seeking entry-level roles in Software Development, Cybersecurity, or IT Support. Based in Kalyan, Mumbai, Maharashtra, India.">
+<meta property="og:title" content="Nitin Upadhyay — Portfolio">
+<meta property="og:description" content="B.Sc IT graduate seeking entry-level roles in Software Development, Cybersecurity, or IT Support.">
+<meta property="og:type" content="website">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <span>N</span><span>U</span>
+  </div>
+  <div class="preloader-bar">
+    <div class="preloader-bar-fill" id="preloaderFill"></div>
+  </div>
+  <div class="preloader-pct" id="preloaderPct">0%</div>
+</div>
+
+<!-- Nav -->
+<nav class="nav" id="mainNav">
+  <a href="#top" class="nav-mark">N·U</a>
+  <div class="nav-links">
+    <a href="#chapters" data-tab-link="about">About</a>
+    <a href="#chapters" data-tab-link="skills">Skills</a>
+    <a href="#chapters" data-tab-link="projects">Projects</a>
+    <a href="assets/docs/Nitin-Upadhyay-Resume.pdf" download class="nav-resume">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+      <span>Resume</span>
+    </a>
+    <a href="#contact" class="nav-cta"><span>Contact Me</span></a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="hero-sticky">
+      <div class="hero-split">
+
+        <!-- LEFT — INFO PANEL -->
+        <div class="hero-info">
+          <p class="hero-eyebrow" id="heroEyebrow">PORTFOLIO&nbsp;&nbsp;/&nbsp;&nbsp;2026</p>
+
+          <div class="hero-stage-wrap">
+            <div class="hero-stage is-active" data-stage="name">
+              <span class="hero-hi">Hi, I am</span>
+              <h1 class="hero-name">Nitin<br>Upadhyay</h1>
+              <p class="hero-tagline">— just getting started</p>
+            </div>
+
+            <div class="hero-stage" data-stage="dob">
+              <span class="hero-label">Born On</span>
+              <h2 class="hero-big">14<span class="hero-sep">·</span>05<span class="hero-sep">·</span>2006</h2>
+            </div>
+
+            <div class="hero-stage" data-stage="birthplace">
+              <span class="hero-label">Place of Birth</span>
+              <h2 class="hero-big">Uttar Pradesh</h2>
+              <span class="hero-sub">India</span>
+            </div>
+
+            <div class="hero-stage" data-stage="location">
+              <span class="hero-label">Currently Based In</span>
+              <h2 class="hero-big">Kalyan, Mumbai</h2>
+              <span class="hero-sub">Maharashtra, India</span>
+            </div>
+          </div>
+
+          <!-- Chapter rail — tracks scroll progress through the hero -->
+          <div class="hero-rail" id="heroRail">
+            <div class="rail-track"><div class="rail-track-fill" id="railFill"></div></div>
+            <div class="rail-item is-active" data-rail="name"><span class="rail-num">01</span><span class="rail-label">Identity</span></div>
+            <div class="rail-item" data-rail="dob"><span class="rail-num">02</span><span class="rail-label">Born</span></div>
+            <div class="rail-item" data-rail="birthplace"><span class="rail-num">03</span><span class="rail-label">Origin</span></div>
+            <div class="rail-item" data-rail="location"><span class="rail-num">04</span><span class="rail-label">Based&nbsp;In</span></div>
+          </div>
+
+          <div class="hero-bottom-row">
+            <div class="hero-scrollcue" id="scrollCue">
+              <div class="scrollcue-line"><i></i></div>
+              <span>Scroll</span>
+            </div>
+
+            <div class="hero-social" id="heroSocial">
+              <a href="mailto:nitinu399@gmail.com" class="social-btn" aria-label="Email Nitin">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+              </a>
+              <a href="https://github.com/nitinu399-alt" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.19-1.11-1.51-1.11-1.51-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .28.18.61.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/nitin-upadhyay-354354419" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-3.5c0-1.4.9-2.5 2.25-2.5S16 11.6 16 13v3.5"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT — VISUAL -->
+        <div class="hero-visual">
+          <canvas id="heroCanvas"></canvas>
+          <div class="hero-vignette"></div>
+          <div class="hero-visual-frame" aria-hidden="true"></div>
+          <div class="hero-progress" aria-hidden="true">
+            <div class="hero-progress-fill" id="heroProgressFill"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-diagonal" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ================= INTRO / MANIFESTO ================= -->
+  <section class="intro" id="intro">
+    <p class="intro-eyebrow reveal-up">A note, before the rest</p>
+    <h2 class="intro-line">
+      <span class="reveal-line"><span>Some stories begin with certainty.</span></span>
+      <span class="reveal-line"><span>This one begins with <em>curiosity</em> —</span></span>
+      <span class="reveal-line"><span>and the rest is still unfolding.</span></span>
+    </h2>
+  </section>
+
+  <!-- ================= CHAPTERS ================= -->
+  <section class="chapters" id="chapters">
+    <div class="chapters-head reveal-up">
+      <span class="section-eyebrow">Index</span>
+      <h2 class="section-title">Read a Chapter</h2>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <div class="tabs-row" id="tabsRow">
+        <button class="tab-btn is-active" data-tab="about">
+          <span class="tab-num">01</span><span class="tab-label">About</span>
+        </button>
+        <button class="tab-btn" data-tab="education">
+          <span class="tab-num">02</span><span class="tab-label">Education</span>
+        </button>
+        <button class="tab-btn" data-tab="skills">
+          <span class="tab-num">03</span><span class="tab-label">Skills</span>
+        </button>
+        <button class="tab-btn" data-tab="projects">
+          <span class="tab-num">04</span><span class="tab-label">Projects</span>
+        </button>
+        <button class="tab-btn" data-tab="contactinfo">
+          <span class="tab-num">05</span><span class="tab-label">Contact</span>
+        </button>
+        <div class="tab-indicator" id="tabIndicator"></div>
+      </div>
+
+      <div class="panels" id="panels">
+
+        <!-- PANEL 01 — ABOUT -->
+        <article class="panel is-active" data-panel="about">
+          <div class="panel-grid">
+            <div class="panel-main">
+              <span class="panel-eyebrow">Chapter&nbsp;01</span>
+              <h3 class="panel-title">The Story So Far</h3>
+              <p class="panel-text">
+                Born on the 14th of May, 2006, in Uttar Pradesh — a beginning
+                etched into the heart of India. Today, life continues in
+                Kalyan, Mumbai, Maharashtra, where twenty-one years of quiet
+                curiosity are shaping the next chapter. This portfolio isn't
+                a finished résumé — it's a first page, written honestly,
+                with a lot more still to come.
+              </p>
+              <p class="panel-text panel-objective">
+                <b>Looking for:</b> an entry-level role in Software Development,
+                Cybersecurity, or IT Support — eager to apply what three years
+                of B.Sc IT built, and to keep learning fast on the job.
+              </p>
+            </div>
+            <div class="panel-specs">
+              <div class="spec-row"><span>Born</span><b>14.05.2006</b></div>
+              <div class="spec-row"><span>Origin</span><b>Uttar Pradesh, IN</b></div>
+              <div class="spec-row"><span>Based In</span><b>Kalyan, Mumbai</b></div>
+              <div class="spec-row"><span>Age</span><b>21</b></div>
+              <div class="spec-row"><span>Languages</span><b>English · Hindi · Marathi</b></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PANEL 02 — EDUCATION -->
+        <article class="panel" data-panel="education">
+          <div class="panel-grid">
+            <div class="panel-main">
+              <span class="panel-eyebrow">Chapter&nbsp;02</span>
+              <h3 class="panel-title">Bachelor of Science — IT</h3>
+              <p class="panel-text">
+                Graduated from the University of Mumbai in April 2026 with a
+                CGPI of 7.55 — six semesters, a rocky start, and a strong
+                finish. The chart says more than the paragraph does.
+              </p>
+            </div>
+            <div class="edu-block">
+              <div class="panel-specs">
+                <div class="spec-row"><span>Degree</span><b>B.Sc. Information Technology</b></div>
+                <div class="spec-row"><span>University</span><b>Mumbai</b></div>
+                <div class="spec-row"><span>CGPI</span><b>7.55</b></div>
+                <div class="spec-row"><span>Result</span><b>Successful · 2026</b></div>
+              </div>
+              <div class="sgpi-chart" aria-label="Semester-wise SGPI progression">
+                <div class="sgpi-bar" style="--v:55" data-val="5.50"><span class="sgpi-label">S1</span></div>
+                <div class="sgpi-bar" style="--v:52" data-val="5.20"><span class="sgpi-label">S2</span></div>
+                <div class="sgpi-bar" style="--v:84" data-val="8.40"><span class="sgpi-label">S3</span></div>
+                <div class="sgpi-bar" style="--v:86" data-val="8.60"><span class="sgpi-label">S4</span></div>
+                <div class="sgpi-bar" style="--v:82" data-val="8.20"><span class="sgpi-label">S5</span></div>
+                <div class="sgpi-bar is-peak" style="--v:94" data-val="9.40"><span class="sgpi-label">S6</span></div>
+              </div>
+              <p class="sgpi-caption">SGPI by semester — the climb is the point</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- PANEL 03 — SKILLS -->
+        <article class="panel" data-panel="skills">
+          <div class="panel-grid">
+            <div class="panel-main">
+              <span class="panel-eyebrow">Chapter&nbsp;03</span>
+              <h3 class="panel-title">Foundations</h3>
+              <p class="panel-text">
+                Three years of B.Sc IT laid the groundwork across these
+                areas. The degree is done — real-world fluency is the part
+                still being built, one project at a time.
+              </p>
+              <div class="soft-skills">
+                <span class="soft-skill">Quick Learner</span>
+                <span class="soft-skill">Team Collaboration</span>
+                <span class="soft-skill">Problem Solving</span>
+                <span class="soft-skill">Time Management</span>
+                <span class="soft-skill">Adaptability</span>
+                <span class="soft-skill">Attention to Detail</span>
+              </div>
+            </div>
+            <div class="skills-block">
+
+              <div class="skill-group">
+                <span class="skill-group-label">Programming &amp; Development</span>
+                <div class="skill-tags">
+                  <span class="skill-tag">Android Programming</span>
+                  <span class="skill-tag">Core Java</span>
+                  <span class="skill-tag">HTML / CSS / JS</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <span class="skill-group-label">Security &amp; Cyber Law</span>
+                <div class="skill-tags">
+                  <span class="skill-tag">Information Security Fundamentals</span>
+                  <span class="skill-tag">IT Act &amp; Cyber Laws</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <span class="skill-group-label">Data &amp; Analytics</span>
+                <div class="skill-tags">
+                  <span class="skill-tag">Business Intelligence</span>
+                  <span class="skill-tag">Data Analytics</span>
+                  <span class="skill-tag">Fundamentals of GIS</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <span class="skill-group-label">Tools &amp; Platforms</span>
+                <div class="skill-tags">
+                  <span class="skill-tag">MS Office Suite</span>
+                  <span class="skill-tag">Database Basics</span>
+                  <span class="skill-tag">Git / GitHub</span>
+                  <span class="skill-tag">Windows · Linux Basics</span>
+                </div>
+              </div>
+
+              <p class="skills-note">— currently exploring: everything</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- PANEL 04 — PROJECTS -->
+        <article class="panel" data-panel="projects">
+          <div class="panel-head-row">
+            <span class="panel-eyebrow">Chapter&nbsp;04</span>
+            <h3 class="panel-title">Things I've Built</h3>
+            <p class="panel-text">
+              No professional experience yet — so here's what filled that
+              gap: a real client-less project shipped for someone who
+              mattered, and the capstone that closed out the degree.
+            </p>
+          </div>
+
+          <div class="project-grid">
+
+            <!-- PROJECT 1 — papa birthday site -->
+            <div class="project-card">
+              <div class="project-visual project-visual--papa" aria-hidden="true">
+                <span class="project-visual-devanagari">जन्मदिन मुबारक</span>
+                <span class="project-visual-sub">पापा</span>
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h4 class="project-title">Papa — A Birthday Website</h4>
+                  <span class="project-tag-live">Live</span>
+                </div>
+                <p class="project-desc">
+                  A one-night build for his father's birthday — a scrolling,
+                  multi-page Hindi tribute site with photos and a message on
+                  every page. Small in scope, but shipped end-to-end and
+                  live the same day.
+                </p>
+                <div class="project-tech">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://nitinu399-alt.github.io/papa/" target="_blank" rel="noopener" class="project-link">
+                    <span>View Live</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+                  </a>
+                  <a href="https://github.com/nitinu399-alt/papa" target="_blank" rel="noopener" class="project-link project-link--ghost">
+                    <span>Source</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.19-1.11-1.51-1.11-1.51-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .28.18.61.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- PROJECT 2 — College Management System -->
+            <div class="project-card">
+              <div class="project-visual project-visual--cms" aria-hidden="true">
+                <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg>
+                <div class="project-visual-grade">
+                  <span class="grade-letter">O</span>
+                  <span class="grade-caption">Outstanding</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h4 class="project-title">College Management System</h4>
+                  <span class="project-tag-academic">Academic</span>
+                </div>
+                <p class="project-desc">
+                  Final-year capstone (Project Implementation, Sem VI) — built
+                  end-to-end with a project partner, from requirements and
+                  design through coding, testing and full documentation.
+                  Scored 141/150, Grade O.
+                </p>
+                <div class="project-tech">
+                  <span>SDLC</span><span>Database Design</span><span>Documentation</span>
+                </div>
+                <div class="project-links">
+                  <span class="project-link project-link--static">
+                    <span>Score 141/150</span>
+                  </span>
+                  <span class="project-link project-link--static project-link--ghost">
+                    <span>Blackbook on request</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- PANEL 05 — CONTACT -->
+        <article class="panel" data-panel="contactinfo">
+          <div class="panel-grid">
+            <div class="panel-main">
+              <span class="panel-eyebrow">Chapter&nbsp;05</span>
+              <h3 class="panel-title">Let's Talk</h3>
+              <p class="panel-text">
+                A project, a question, or just hello — my inbox is always open.
+              </p>
+              <div class="email-row">
+                <a href="mailto:nitinu399@gmail.com" class="email-link">nitinu399@gmail.com</a>
+                <button class="copy-btn" id="copyEmailBtn" type="button" aria-label="Copy email address">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+              <div class="contact-social-row">
+                <a href="https://github.com/nitinu399-alt" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.46-1.19-1.11-1.51-1.11-1.51-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .28.18.61.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/nitin-upadhyay-354354419" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-3.5c0-1.4.9-2.5 2.25-2.5S16 11.6 16 13v3.5"/></svg>
+                </a>
+                <a href="tel:+918693003110" class="social-btn" aria-label="Call Nitin">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="panel-specs">
+              <div class="spec-row"><span>Email</span><b>nitinu399@gmail.com</b></div>
+              <div class="spec-row"><span>Phone</span><b>+91 86930 03110</b></div>
+              <div class="spec-row"><span>Location</span><b>Kalyan, Mumbai</b></div>
+              <div class="spec-row"><span>State</span><b>Maharashtra, IN</b></div>
+              <div class="spec-row spec-row--resume">
+                <a href="assets/docs/Nitin-Upadhyay-Resume.pdf" download class="resume-download-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                  <span>Download Résumé</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT / CTA ================= -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <span class="section-eyebrow reveal-up">Get in touch</span>
+      <h2 class="contact-title reveal-up">
+        Let's build the<br>next chapter<em>.</em>
+      </h2>
+      <a href="mailto:nitinu399@gmail.com" class="contact-cta reveal-up">
+        <span class="contact-cta-text">nitinu399@gmail.com</span>
+        <span class="contact-cta-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+        </span>
+      </a>
+      <div class="contact-cta-row reveal-up">
+        <a href="https://github.com/nitinu399-alt" target="_blank" rel="noopener" class="contact-mini-link">GitHub</a>
+        <span class="contact-mini-dot">·</span>
+        <a href="https://www.linkedin.com/in/nitin-upadhyay-354354419" target="_blank" rel="noopener" class="contact-mini-link">LinkedIn</a>
+        <span class="contact-mini-dot">·</span>
+        <a href="assets/docs/Nitin-Upadhyay-Resume.pdf" download class="contact-mini-link">Résumé</a>
+      </div>
+      <p class="contact-loc reveal-up">Kalyan · Mumbai · Maharashtra, India</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>N. Upadhyay</span>
+    <span>&copy; 2026</span>
+    <button id="backToTop" class="back-top" aria-label="Back to top">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+  </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@latest/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@latest/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
